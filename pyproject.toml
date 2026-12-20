@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "entmono-lab"
+version = "0.1.0"
+description = "Exact/numeric laboratory for entropy monotonicity of |x|^ell+c (arXiv:2612.28929)"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["entmono_lab"]
